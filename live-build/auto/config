@@ -7,6 +7,5 @@ lb config noauto \
   --bootloader grub-efi \
   --linux-flavours amd64 \
   --archive-areas "main contrib non-free non-free-firmware" \
-  --package-lists none \
   --memtest none \
   "${@}"
