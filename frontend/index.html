@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Console OS</title>
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<div id="splash" class="splash">
+  <div class="splash-logo">Console<span>OS</span></div>
+  <div class="splash-bar"><div class="splash-fill"></div></div>
+  <div class="splash-hint">Connect a controller</div>
+</div>
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <div class="brand">Console OS</div>
+    <div class="status"><span id="clock"></span> <span id="net">●</span></div>
+  </header>
+  <main class="stage">
+    <div class="tiles" id="tiles">
+      <button class="tile" data-app="xcloud" tabindex="0">
+        <div class="tile-art xcloud"></div>
+        <div class="tile-label">Xbox Cloud Gaming</div>
+      </button>
+      <button class="tile" data-app="geforce" tabindex="0">
+        <div class="tile-art geforce"></div>
+        <div class="tile-label">GeForce NOW</div>
+      </button>
+      <button class="tile" data-app="chiaki" tabindex="0">
+        <div class="tile-art chiaki"></div>
+        <div class="tile-label">Chiaki</div>
+      </button>
+      <button class="tile" data-app="moonlight" tabindex="0">
+        <div class="tile-art moonlight"></div>
+        <div class="tile-label">Moonlight</div>
+      </button>
+      <button class="tile" data-app="settings" tabindex="0">
+        <div class="tile-art settings"></div>
+        <div class="tile-label">Settings</div>
+      </button>
+      <button class="tile" data-app="power" tabindex="0">
+        <div class="tile-art power"></div>
+        <div class="tile-label">Power</div>
+      </button>
+    </div>
+  </main>
+  <div id="overlay" class="overlay hidden"></div>
+</div>
+<script src="scripts/gamepad.js"></script>
+<script src="scripts/router.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>

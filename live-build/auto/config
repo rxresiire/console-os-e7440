@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+lb config noauto \
+  --distribution bookworm \
+  --architectures amd64 \
+  --binary-images iso-hybrid \
+  --bootloader grub-efi \
+  --uefi-secure-boot disable \
+  --linux-flavours amd64 \
+  --archive-areas "main contrib non-free non-free-firmware" \
+  --packages-lists none \
+  --memtest none \
+  "${@}"
