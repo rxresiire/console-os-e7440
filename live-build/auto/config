@@ -5,9 +5,8 @@ lb config noauto \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --bootloader grub-efi \
-  --uefi-secure-boot disable \
   --linux-flavours amd64 \
   --archive-areas "main contrib non-free non-free-firmware" \
-  --packages-lists none \
+  --package-lists none \
   --memtest none \
   "${@}"
